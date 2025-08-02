@@ -1,0 +1,70 @@
+.navbar {
+  background-color: var(--navbar-bg);
+  padding: 1rem 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.nav-logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--navbar-text);
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+.nav-links a {
+  color: var(--navbar-text);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--navbar-hover);
+}
+
+.nav-button {
+  background-color: transparent;
+  border: 1px solid var(--navbar-hover);
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  font-weight: 500;
+  color: var(--navbar-text);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav-button:hover {
+  background-color: var(--navbar-hover);
+  color: #fff;
+}
+
+:root {
+  --navbar-bg: #1a1a1a;
+  --navbar-text: #ffffff;
+  --navbar-hover: #646cff;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --navbar-bg: #ffffff;
+    --navbar-text: #213547;
+    --navbar-hover: #747bff;
+  }
+}

@@ -1,0 +1,26 @@
+.dashboard-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: #1e1e1e;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.dashboard-title {
+  font-size: 2rem;
+  color: #223d61;
+  margin-bottom: 1rem;
+}
+
+.session-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.error-message {
+  color: #ff4c4c;
+  font-weight: bold;
+  margin-top: 1rem;
+}
